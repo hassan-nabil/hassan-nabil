@@ -22,7 +22,7 @@
 
 ### 💬 Ask me about
 - Co-op hunting as a CS student 😭
-- Cloud, DevOps, FSD and vibe-coding
+- Cloud, DevOps, FSD
 - Building accessible, user-friendly applications
 - anything
 
